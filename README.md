@@ -1,8 +1,8 @@
 # Water Quality Stripes
 
-Long-term water quality records contain valuable information about how rivers have changed, but these changes are not always easy to communicate using conventional graphs. We developed **Water Quality Stripes** as a simple way of presenting annual nutrient concentrations and their changes over time. Each stripe represents one year, with darker colours indicating higher concentrations and lighter colours indicating lower concentrations. Annual mean concentrations are also shown as a black line with a white outline, so that the actual concentration changes can still be seen.
-
 ![River Aire Water Quality Stripes](./River%20Aire%20Water%20Quality%20Stripes.png)
+
+Long-term water quality records contain valuable information about how rivers have changed, but these changes are not always easy to communicate using conventional graphs. We developed **Water Quality Stripes** as a simple way of presenting annual nutrient concentrations and their changes over time. Each stripe represents one year, with darker colours indicating higher concentrations and lighter colours indicating lower concentrations. Annual mean concentrations are also shown as a black line with a white outline, so that the actual concentration changes can still be seen.
 
 This repository provides Python code for producing Water Quality Stripes for **orthophosphate-P, nitrate-N and ammonium-N**. It was developed as part of our study of long-term nutrient trends in 15 rivers in England and Wales. We have made the code available so that other researchers and catchment groups can apply the same approach to their own monitoring data. The script works with different lengths of record and uses the same colour categories for each nutrient, allowing concentrations to be compared between rivers.
 
