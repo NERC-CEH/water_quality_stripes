@@ -81,6 +81,10 @@ The code can be adapted for other river monitoring datasets, subject to the repo
 
 If the approach is applied to other water quality parameters, different colour scales and concentration categories may be needed. We recommend checking these carefully rather than assuming that the categories developed for the three nutrients in this study are appropriate for other determinands.
 
+## Water Quality Stripes Portal
+
+Explore and visualise long-term river nutrient concentrations through the interactive [Water Quality Stripes Portal](https://connect-apps.ceh.ac.uk/water_quality_stripes/), developed by [Wilson Chan](https://www.ceh.ac.uk/staff/wilson-chan) at the UK Centre for Ecology & Hydrology (UKCEH).
+
 ## Developer
 
 The Water Quality Stripes Python code was developed by [Mike Bowes](https://www.ceh.ac.uk/staff/mike-bowes) at the UK Centre for Ecology & Hydrology (UKCEH).
