@@ -38,7 +38,7 @@ By default, the first and last years are taken from the workbook. To plot a shor
 ```bash
 python water_quality_stripes.py "example_data.xlsx" --start-year 2000 --end-year 2020 --output river_stripes.pdf
 ```
-![River Aire Water Quality Stripes.png](https://raw.githubusercontent.com/NERC-CEH/water_quality_stripes/refs/heads/main/River Aire Water Quality Stripes.png)
+![River Aire Water Quality Stripes](./River%20Aire%20Water%20Quality%20Stripes.png)
 
 Figures can be saved as **PNG, PDF or SVG** by changing the output file extension. If no output name is supplied, the script creates `water_quality_stripes.png` in the working directory.
 
@@ -66,6 +66,8 @@ Run the tests using:
 ```bash
 python -m unittest -v test_water_quality_stripes
 ```
+
+![River Thame Water Quality Stripes](./River%20Thame%20Water%20Quality%20Stripes.png)
 
 ## Associated paper
 
