@@ -2,6 +2,8 @@
 
 Long-term water quality records contain valuable information about how rivers have changed, but these changes are not always easy to communicate using conventional graphs. We developed **Water Quality Stripes** as a simple way of presenting annual nutrient concentrations and their changes over time. Each stripe represents one year, with darker colours indicating higher concentrations and lighter colours indicating lower concentrations. Annual mean concentrations are also shown as a black line with a white outline, so that the actual concentration changes can still be seen.
 
+![River Aire Water Quality Stripes](./River%20Aire%20Water%20Quality%20Stripes.png)
+
 This repository provides Python code for producing Water Quality Stripes for **orthophosphate-P, nitrate-N and ammonium-N**. It was developed as part of our study of long-term nutrient trends in 15 rivers in England and Wales. We have made the code available so that other researchers and catchment groups can apply the same approach to their own monitoring data. The script works with different lengths of record and uses the same colour categories for each nutrient, allowing concentrations to be compared between rivers.
 
 > **Important:** These stripes show nutrient concentrations and their changes through time. They do not, by themselves, indicate whether a river meets environmental quality standards. The colour boundaries were chosen for visualising the data and are **not regulatory thresholds**.
@@ -38,9 +40,9 @@ By default, the first and last years are taken from the workbook. To plot a shor
 ```bash
 python water_quality_stripes.py "example_data.xlsx" --start-year 2000 --end-year 2020 --output river_stripes.pdf
 ```
-![River Aire Water Quality Stripes](./River%20Aire%20Water%20Quality%20Stripes.png)
+Figures can be saved as **PNG, PDF or SVG** by changing the output file extension. If no output name is supplied, the script creates `water_quality_stripes.png` in the working directory. See sample below. 
 
-Figures can be saved as **PNG, PDF or SVG** by changing the output file extension. If no output name is supplied, the script creates `water_quality_stripes.png` in the working directory.
+![River Thame Water Quality Stripes](./River%20Thame%20Water%20Quality%20Stripes.png)
 
 ## Interpretation and treatment of missing data
 
@@ -67,7 +69,7 @@ Run the tests using:
 python -m unittest -v test_water_quality_stripes
 ```
 
-![River Thame Water Quality Stripes](./River%20Thame%20Water%20Quality%20Stripes.png)
+The output figures generated from the example datasets are shown earlier in this README.
 
 ## Associated paper
 
